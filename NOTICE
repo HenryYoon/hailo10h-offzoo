@@ -1,0 +1,11 @@
+Code in this repository: MIT (see LICENSE).
+
+Parts of hailo10h_offzoo/hn.py, hailo10h_offzoo/blocks.py and hailo10h_offzoo/models/gemma4.py are derived from
+wishlist369/gemma4-hailo10h (convert/g4conv.py), MIT License, Copyright (c) 2026 madmanjoe.
+
+Hailo Dataflow Compiler, HailoRT and the Qwen2-1.5B reference HAR are Hailo Technologies' software and are
+NOT included here; obtain them from Hailo (developer zone / dev-public.hailo.ai).
+
+Model weights are not included. Gemma 4 E2B (google/gemma-4-E2B-it) is licensed under the Apache License 2.0.
+LFM2 (LiquidAI/LFM2-350M) is licensed under the LFM Open License v1.0.
+Gemma is a trademark of Google LLC. This project is not affiliated with or endorsed by Hailo, Google or Liquid AI.

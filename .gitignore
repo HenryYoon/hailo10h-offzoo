@@ -1,0 +1,13 @@
+*.hef
+*.har
+*.whl
+*.npz
+*.npy
+*.onnx
+*.safetensors
+*.hn
+*.hn.json
+__pycache__/
+build/
+chunk/
+out/

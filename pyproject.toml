@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hailo10h-offzoo"
+dynamic = ["version"]
+description = "Compiler front end for running off-zoo LLMs on the Hailo-10H. Requires the Hailo Dataflow Compiler, which is not on PyPI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# Deliberately empty. The Hailo Dataflow Compiler pins numpy and friends, so this package must not pull its own
+# versions into that environment. torch, safetensors and transformers are needed for conversion only.
+dependencies = []
+
+[project.optional-dependencies]
+convert = ["torch", "safetensors", "numpy"]
+tools = ["xxhash"]
+
+[tool.setuptools.dynamic]
+version = { attr = "hailo10h_offzoo.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["hailo10h_offzoo*"]
